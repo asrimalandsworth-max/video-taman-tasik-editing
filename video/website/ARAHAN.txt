@@ -1,0 +1,6 @@
+Tolong masukkan video ini ke website irasrimahartanah.com untuk listing 141 (Taman Tasik Utama, Ayer Keroh).
+
+1. Dalam folder zip ini ada 141.mp4 dan 141.jpg. Salin kedua-duanya ke ~/Websites/ir-asrima-hartanah/assets/video/
+2. Dalam assets/config.js, tambah '141': '2:29' pada senarai "video". Kekalkan ID lain yang sedia ada.
+3. Jalankan ./deploy.sh
+4. Semak https://irasrimahartanah.com/rumah?id=141 ada butang "Tonton video rumah ini" dan videonya boleh dimainkan.

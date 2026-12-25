@@ -1,0 +1,30 @@
+TUGAS: Siapkan 1 kempen Meta Ads (1 ad set, 7 iklan) dalam Ads Manager guna browser. Pengguna tak nak buat sendiri; buatkan untuk dia.
+
+PERATURAN
+- JANGAN tekan Publish. Simpan sebagai DRAF sahaja. Publish hanya selepas pengguna sendiri tengok ringkasan dan kata setuju dalam chat.
+- Jangan ubah atau padam kempen lain. Jangan tukar kad, bil atau setting akaun.
+- Kalau Facebook minta login, kod atau kata laluan, minta pengguna isi sendiri dalam browser.
+- Kalau ada akaun iklan lebih dari satu, tanya pengguna yang mana.
+- Guna harga dan fakta tepat dari AYAT-IKLAN.txt. Jangan tambah fakta.
+
+LANGKAH
+1. Buka https://adsmanager.facebook.com. Pengguna mungkin dah ada draf "Jual Rumah Melaka - WhatsApp" dengan ad set "Melaka 25-55". Kalau ada, sambung draf itu; jangan buat dua.
+2. Kempen: objektif Engagement, setup manual, nama "Jual Rumah Melaka - WhatsApp".
+3. Ad set (semak atau isi):
+   - Nama: Melaka 25-55
+   - Lokasi penukaran: Message destinations / Messaging apps, WhatsApp sahaja
+   - Page: Rumah Idaman Mampu Milik
+   - WhatsApp: 019-419 9004
+   - Bajet: RM30 sehari (MYR), tamat 7 hari selepas mula
+   - Lokasi: negeri Melaka sahaja (buang Malaysia)
+   - Umur: 25-55 (atau minimum 25 kalau itu sahaja yang ada)
+   - Placements: Advantage+
+4. Buat 7 iklan dalam ad set yang SAMA. Untuk setiap iklan:
+   - Format: single image, gambar ikut nombor (1-listing-137.jpg untuk IKLAN 1, dan seterusnya)
+   - Crop: Original atau 4:5, jangan potong harga atau nombor telefon
+   - Primary text dan Headline (Tajuk): dari AYAT-IKLAN.txt
+   - Butang: WhatsApp
+   - OFF semua enhancement / AI yang mengubah gambar atau teks
+   - Nama iklan: ID + nama taman, cth. "137 Taman Rambai Jaya"
+5. Semak semula: 1 kempen, 1 ad set, 7 iklan, setiap poster padan dengan ayat dan harganya.
+6. Berhenti. Tunjuk ringkasan (bajet, tarikh mula/tamat, jumlah belanja, 7 iklan) dan tanya pengguna sama ada mahu Publish.
