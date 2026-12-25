@@ -37,7 +37,6 @@ def endcard():
 
 X=[
 (1,0,1.88,1,[(0,99,"BAWAH RM200K","Taman Seri Krubong, Melaka")],[]),
-(2,0,3.3,1,[(0,99,"BAWAH RM200K","Taman Seri Krubong, Melaka")],[]),
 (3,0,23.2,1,[(0,5.65,"HOT LOCATION","Taman Seri Krubong, Melaka"),(5.65,99,"BAWAH RM200K","Rumah teres di Melaka")],[(0.1,3,"Okay guys, hari ni saya|nak bawa you all"),(3,5.6,"satu tempat|hot location"),(5.7,7.8,"Rumah bawah RM200,000"),(7.8,10.4,"Mana nak dapat lagi kat|Melaka harga macam ni?"),(10.7,13.3,"Jangan lupa stay tune|sehingga habis"),(13.35,15.5,"Dan jangan lupa komen,|like and share"),(15.75,18.5,"Mana tahu ada kawan-kawan,|saudara-mara"),(18.5,20.9,"yang betul-betul|nak cari rumah"),(20.9,23.1,"You all boleh bantu|dengan share ni, okay?")]),
 (4,0,21.5,1,[(0,5.7,"TAMAN SERI KRUBONG","Melaka Tengah"),(5.7,9.5,"BAWAH RM200K","Taman Seri Krubong"),(9.5,12.7,"FREEHOLD","Good location"),(12.7,99,"DEKAT SEMUA","Dekat pasar malam")],[(0.1,1.35,"Kat mana kita ni?"),(1.35,4.0,"Kita kat Taman|Seri Krubong"),(4.0,5.2,"Melaka Tengah, okay"),(5.7,9.3,"Siapa yang betul-betul cari|rumah bawah RM200,000"),(9.6,10.9,"Freehold, okay"),(10.9,12.65,"Rumah good location"),(12.7,18.3,"Rumah ni dekat dengan|semua kemudahan tau"),(18.35,21.3,"Kat sini dekat dengan|pasar malam")]),
 (5,0,37.1,1,[(0,7,"TAMAN SERI KRUBONG","Melaka"),(7,12.7,"DEKAT SEKOLAH","Dekat tadika & kemudahan"),(12.7,21.1,"HIGHWAY BARU","Tembus ke Ayer Keroh"),(21.1,23.6,"DEKAT KILANG","Senang ulang-alik kerja"),(23.6,34.9,"RUMAH PERTAMA","Sesuai untuk pasangan baru"),(34.9,99,"JOM MASUK","Tengok dalam rumah")],[(0.2,1.15,"Okay korang"),(1.35,3.6,"Kat mana kita?"),(3.6,6.9,"Kita berada di Taman|Seri Krubong, Melaka"),(7.1,9.9,"Rumah ni dekat dengan|semua kemudahan lah"),(9.9,12.5,"Dekat dengan sekolah,|tadika semua"),(12.75,18,"Lepas tu dekat dengan|highway yang baru tu"),(18,21,"yang nak tembus pergi|ke Ayer Keroh tu"),(21.3,23.4,"Dekat dengan|kilang-kilang"),(23.65,27,"Rumah ni sesuai lah|kepada mana-mana"),(27,30.8,"yang baru|berumah tangga kan"),(30.8,33.2,"Baru anak seorang|ke apa ke"),(33.4,34.7,"Sesuai lah"),(34.95,36.8,"Okay, jom saya bawa|masuk rumah")]),
@@ -46,7 +45,7 @@ X=[
 (8,0,11.7,1,[(0,99,"BILIK TIDUR 3","Muat katil Queen")],[(0.4,2.3,"Bilik nombor 3,|jom saya bawa"),(2.7,3.85,"Bilik nombor 3"),(4.4,5.8,"Ni bilik nombor 3"),(6.9,9.15,"Boleh letak katil lah"),(9.15,11.35,"Katil Queen")]),
 (9,0,26.7,1,[(0,9.5,"DAH EXTEND","Sampai ke belakang"),(9.5,19.2,"DAPUR","Table top dah siap"),(19.2,99,"BILIK AIR","1 bilik air")],[(0.1,2.1,"You all, sepatutnya|rumah ni"),(2.1,3.5,"sampai sini je tau"),(3.7,6.9,"Tapi owner dah extend|sampai ke belakang"),(6.9,9.7,"Dia buat satu dapur|dan bilik lah"),(9.9,13.1,"Yang ini dah ada|table top, set siap"),(13.1,15.3,"Table top dah extend|sampai ke belakang"),(15.6,19.6,"So, tak perlu buat|table top lagi"),(19.7,21,"Dan ini toilet"),(22.7,24.7,"Toilet cangkung"),(24.7,26.5,"Okay?")]),
 (10,0,11.3,1,[(0,4,"BERMINAT?","WhatsApp 019-419 9004"),(4,99,"URUSAN A TO Z","Loan sampai lawyer dibantu")],[(0.05,3.85,"Kepada sesiapa berminat,|boleh contact saya"),(4,6.2,"Kita boleh bincang"),(6.3,7.9,"Proses loan"),(7.9,11,"sehingga lawyer, semua|kita sediakan A to Z")]),
-(2,0.5,3.2,1.9,None,[]),
+(9,13.4,16.1,1.9,None,[]),
 ]
 cuts=[0];t=0
 for c,a,b,sl,_,_ in X: t+=(b-a)*sl;cuts.append(round(t*30))
