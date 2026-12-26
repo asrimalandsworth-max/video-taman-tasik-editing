@@ -1,7 +1,7 @@
 import subprocess,sys
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw,ImageFont
-S=sys.argv[1];W=S+"/tr/w/";B=S+"/tr/b/";O=B+"o/"
+S=sys.argv[1];W=S+"/tr/w/";B=S+"/tr/b2/";O=B+"o/"
 def F(w,s): return ImageFont.truetype(f"/usr/share/fonts/opentype/inter/InterDisplay-{w}.otf",s)
 YEL=(255,208,40);NAVY=(14,28,72)
 def run(c):
@@ -37,6 +37,7 @@ def endcard():
 
 BL=(4015,4016,4019,4021,4034)
 X=[
+(4030, 9.15, 13.95, 1, [(0, 99, '2 TINGKAT, END LOT', 'Harga macam single storey!')], [(9.2, 11.95, '2 tingkat, end lot,|dengan harga'), (11.95, 13.9, 'macam single storey!')]),
 (3998,4.4,5.7,1.7,[(0,99,"RM300K NEGO","Taman Tun Rahah, Bukit Katil")],[]),
 (4015,0,25,1,[(0,3.55,"TERES 2 TINGKAT","Bukit Katil, Melaka"),(3.55,8.4,"RM150K BAWAH MARKET","Harga RM300K nego"),(8.4,10.8,"FACING OPEN","Tak menghadap rumah lain"),(10.8,17.6,"DEKAT KEMUDAHAN","Shoplot & masjid"),(17.6,99,"JOM TENGOK","Taman Tun Rahah, Bukit Katil")],[(0.1,1.8,"Okay guys,|ada tak kat sini"),(1.8,3.5,"yang mencari rumah|di Bukit Katil"),(3.6,8.1,"dengan harga RM150K|bawah market value?"),(8.65,10.5,"Rumah facing open"),(10.9,13,"Dekat dengan|kemudahan lah"),(13.2,15.6,"Banyak shoplot kat sini"),(15.6,17.4,"dan dekat dengan masjid"),(17.85,21.7,"Kalau korang nak|tengok rumah ni"),(21.95,24.8,"jangan lupa tonton|sampai habis, okay?")]),
 (4016,0,9.95,1,[(0,3.4,"TAMAN TUN RAHAH","Bukit Katil, Melaka"),(3.4,6.65,"DEKAT KEDAI MAKAN","Jalan kaki je"),(6.65,99,"END LOT","Teres 2 tingkat")],[(0.05,3.2,"Yang menarik ni di Bukit|Katil, Taman Tun Rahah"),(3.4,5,"Dekat dengan|kedai makan"),(5.25,6.7,"Yang itu kedai makan"),(6.7,8.25,"Ni rumah yang|saya nak jual"),(8.3,9.7,"End lot, okay")]),
@@ -48,7 +49,8 @@ X=[
 (4031,0,11.8,1,[(0,99,"TINGKAT ATAS","Rumah full tiles")],[(0.05,1.4,"Saya bawa naik atas"),(1.5,5.3,"Semua rumah ni|full tiles"),(6.95,8.3,"Kalau cat balik,"),(8.3,11.6,"touch up balik sikit,|dah cantik dah")]),
 (4027,0,37.75,1,[(0,3,"TINGKAT ATAS","3 bilik, 2 bilik air"),(3,10.2,"FAMILY AREA","Boleh letak TV"),(10.2,26.75,"MASTER BEDROOM","Aircond owner tinggalkan"),(26.75,33.4,"BILIK AIR MASTER","Toilet dalam bilik"),(33.4,99,"MASTER BEDROOM","Owner akan kemaskan")],[(0.2,2.1,"Atas ada 3 bilik,|2 bilik air"),(3.2,5.4,"Saya review|tingkat atas pula"),(5.4,8.2,"Yang ini family area|kat tingkat atas"),(8.2,9.8,"Boleh letak TV lah"),(10.3,13.4,"Jom masuk tengok|master bed"),(13.5,14.9,"Master bed dia besar"),(15.2,17.3,"Owner akan|tinggalkan aircon"),(17.6,19.9,"Ini memanglah"),(21,23.95,"dalam keadaan|messy sikit"),(23.95,26.3,"sebab tengah dalam|proses nak pindah"),(26.85,29.6,"Dalam master bed ni|ada toilet lah"),(30.6,31.9,"Ini toilet"),(33.9,35.8,"Barang-barang ni nanti|owner akan kemaskan"),(35.8,37.7,"sebab dia|tengah nak pindah")]),
 (4029,0,21.55,1,[(0,6.6,"BILIK TIDUR 3","Muat katil Queen"),(6.6,13.3,"BILIK AIR 3","Di tengah-tengah"),(13.3,99,"BILIK TIDUR 4","Muat katil Queen & almari")],[(0.05,1.1,"Bilik nombor 3"),(1.65,5.3,"Bilik nombor 3 boleh|letak katil Queen, besar"),(7.2,9.8,"Dan ada toilet kat|tengah-tengah ni"),(10.05,11.2,"Okay, toilet"),(13.4,16,"Kemudian,|bilik keempat"),(16.8,19,"Bilik keempat boleh|letak queen size"),(19.25,20.4,"Letak almari lah")]),
-(4030,0,24.7,1,[(0,7,"BERMINAT?","WhatsApp 019-419 9004"),(7,14.1,"RM300K NEGO","2 tingkat, end lot"),(14.1,22.1,"DEKAT SEMUA","JPJ, sekolah teknik, sekolah rendah"),(22.1,99,"BERMINAT?","WhatsApp 019-419 9004")],[(0.1,2.7,"Kepada sesiapa yang|berminat dengan rumah ni"),(3,5.3,"boleh contact saya|untuk bincang harga"),(5.3,6.8,"Kita boleh buat|full loan"),(7.05,9.1,"Memang tak dapat|harga ni"),(9.3,11.9,"2 tingkat, end lot,|dengan harga"),(12,13.8,"macam single storey"),(14.3,16,"Dekat dengan|semua kemudahan"),(16.1,18.2,"Dekat JPJ,|dekat dengan sekolah"),(18.2,20.1,"Sekolah Teknik|Bukit Katil"),(20.1,22.1,"dengan sekolah rendah|semua"),(22.2,24.65,"Siapa yang berminat,|boleh contact saya")]),
+(4030, 0, 9.2, 1, [(0, 7, 'BERMINAT?', 'WhatsApp 019-419 9004'), (7, 99, 'RM300K NEGO', 'Taman Tun Rahah, Bukit Katil')], [(0.1, 2.7, 'Kepada sesiapa yang|berminat dengan rumah ni'), (3, 5.3, 'boleh contact saya|untuk bincang harga'), (5.3, 6.8, 'Kita boleh buat|full loan'), (7.05, 9.1, 'Memang tak dapat|harga ni')]),
+(4030, 14.1, 24.7, 1, [(14.1, 22.1, 'DEKAT SEMUA', 'JPJ, sekolah teknik, sekolah rendah'), (22.1, 99, 'BERMINAT?', 'WhatsApp 019-419 9004')], [(14.3, 16, 'Dekat dengan|semua kemudahan'), (16.1, 18.2, 'Dekat JPJ,|dekat dengan sekolah'), (18.2, 20.1, 'Sekolah Teknik|Bukit Katil'), (20.1, 22.1, 'dengan sekolah rendah|semua'), (22.2, 24.65, 'Siapa yang berminat,|boleh contact saya')]),
 (4034,0,26.05,1,[(0,8.1,"DEKAT MASJID","Depan masjid je"),(8.1,13.1,"FACING OPEN","Tak menghadap rumah lain"),(13.1,16.7,"SANGAT PRIVACY","Kejiranan tenang"),(16.7,99,"CONTACT SEGERA","WhatsApp 019-419 9004")],[(0.05,2.6,"Rumah ni dekat masjid,|tengok tu"),(2.8,5.7,"Kalau solat Subuh tu|memang dengar lah"),(5.9,7.7,"Depan masjid je"),(8.3,10.4,"So, rumah ni betul-betul|facing open"),(10.4,12.6,"Tak menghadap|rumah lain"),(12.9,16.4,"Very privacy, kejiranan|dia sangat tenang"),(16.85,18.9,"So better,|siapa yang berminat"),(18.9,21.9,"rumah ni kena|contact segera lah"),(21.9,24.4,"sebab harga dia memang|tak masuk akal"),(24.7,25.6,"Memang tak masuk akal")]),
 (3998,4.4,5.7,3.9,None,[]),
 ]
@@ -70,7 +72,8 @@ def aud(k):
     d=b-a
     run(["ffmpeg","-v","error","-y","-ss",str(a),"-t",str(d),"-i",f"{W}{c}.mp4","-vn","-af",f"aresample=48000,aformat=channel_layouts=stereo,highpass=f=90,loudnorm=I=-16:TP=-2:LRA=7,aresample=48000,asetpts=N/SR/TB,afade=t=in:d=0.03,afade=t=out:st={d-.06}:d=0.05,alimiter=limit=0.84:level=0,apad=whole_len={ns},atrim=end_sample={ns}",f"{B}a{k:02d}.wav"])
 R=range(len(X))
-with ThreadPoolExecutor(4) as e: list(e.map(seg,R));list(e.map(aud,R))
+N=[int(v) for v in sys.argv[3].split(',')] if len(sys.argv)>3 else R  # bina klip tertentu sahaja
+with ThreadPoolExecutor(3) as e: list(e.map(seg,N));list(e.map(aud,N))
 for m,x in(("s","mp4"),("a","wav")): open(f"{B}{m}.txt","w").write("".join(f"file '{m}{k:02d}.{x}'\n" for k in R))
 run(["ffmpeg","-v","error","-y","-f","concat","-i",B+"s.txt","-f","concat","-i",B+"a.txt","-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-movflags","+faststart",sys.argv[2]])
 print([(X[k][0],round(cuts[k]/30,2)) for k in R],cuts[-1]/30)

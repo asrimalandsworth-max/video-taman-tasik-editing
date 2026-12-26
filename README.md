@@ -4,7 +4,7 @@ Kerja video dan poster iklan Ir Asrima Hartanah.
 
 | Folder | Isi |
 |---|---|
-| `video/` | Video siap: Taman Tasik Utama (v8), Taman Seri Krubong (v2) dan Taman Tun Rahah (v1) |
+| `video/` | Video siap: Taman Tasik Utama (v8), Taman Seri Krubong (v2) dan Taman Tun Rahah (v2) |
 | `video/website/` | Video pendek dan gambar muka listing 141 untuk website |
 | `iklan/` | 7 poster iklan, ayat iklan dan arahan kempen |
 | `skrip/video/` | Skrip Python untuk potong, kapsyen, kabur plat dan cantum video |
