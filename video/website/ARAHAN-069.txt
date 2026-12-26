@@ -1,0 +1,6 @@
+Tolong masukkan video ini ke website irasrimahartanah.com untuk listing 069 (Taman Krubong, Krubong).
+
+1. Dalam folder zip ini ada 069.mp4 dan 069.jpg. Salin kedua-duanya ke ~/Websites/ir-asrima-hartanah/assets/video/
+2. Dalam assets/config.js, tambah '069': '3:26' pada senarai "video". Kekalkan semua ID lain yang sedia ada (005, 017, 136, 140, 141).
+3. Jalankan ./deploy.sh
+4. Semak https://irasrimahartanah.com/rumah?id=069 ada butang "Tonton video rumah ini" dan videonya boleh dimainkan.
